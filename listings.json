@@ -426,5 +426,112 @@
       "Very well known",
       "Takes a few minutes"
     ]
+  },
+  {
+    "id": "american-ancestors-essay",
+    "name": "Young Family Historians Essay",
+    "sponsor": "American Ancestors",
+    "amount": 500,
+    "amountNote": "Grades 9-12 winner. Semifinalist gets $250",
+    "deadline": "2027-04-01",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "essay",
+    "about": "Pick an object that means something to you and explain what it says about you or your family's history. Judges look for real research, such as talking to relatives. Work written with AI is not allowed.",
+    "needs": [
+      "Essay of about 1,000 words, as a PDF",
+      "Family history research",
+      "Online entry form"
+    ],
+    "url": "https://www.americanancestors.org/Essay-Contest-2027",
+    "sourceURL": "https://www.americanancestors.org/Essay-Contest-2027",
+    "narrow": 0.6,
+    "small": 0.65,
+    "effort": 0.55,
+    "why": [
+      "Family history topic",
+      "Genealogy nonprofit",
+      "Needs research and 1,000 words"
+    ]
+  },
+  {
+    "id": "jasna-essay",
+    "name": "Jane Austen Essay Contest",
+    "sponsor": "Jane Austen Society of North America",
+    "amount": 1000,
+    "amountNote": "First place. Second is $500, third is $250",
+    "opens": "2027-02-28",
+    "opensNote": "Topic and deadline post in late February, exact day not given",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "essay",
+    "about": "An essay on a yearly Jane Austen topic, with a separate high school division. You don't have to be a member. The 2027 topic and deadline aren't posted yet.",
+    "needs": [
+      "Essay on the 2027 topic"
+    ],
+    "url": "https://jasna.org/programs/essay-contest/",
+    "sourceURL": "https://jasna.org/programs/essay-contest/",
+    "narrow": 0.8,
+    "small": 0.75,
+    "effort": 0.65,
+    "why": [
+      "Only about Jane Austen",
+      "Volunteer-run literary society",
+      "You need to read Austen closely"
+    ]
+  },
+  {
+    "id": "young-romantics",
+    "name": "Young Romantics Prizes",
+    "sponsor": "Keats-Shelley Memorial Association",
+    "amountNote": "\u00a3700 for each winner. Highly commended entries get \u00a3300",
+    "deadline": "2027-02-01",
+    "deadlineNote": "Closes at 10am UK time, which is early morning in the US.",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "creative",
+    "about": "Write a poem about oceans, or an essay on how Keats, Shelley or Byron wrote about the sea. Open worldwide if you were 15 to 18 on August 31, 2026. Work written with AI is not allowed.",
+    "needs": [
+      "Poem of up to 30 lines, or a 750 to 1,000 word essay",
+      "PDF without your name on it"
+    ],
+    "url": "https://keats-shelley.org/prizes/",
+    "sourceURL": "https://keats-shelley.org/prize/young-romantics-poetry-prize/",
+    "narrow": 0.7,
+    "small": 0.7,
+    "effort": 0.45,
+    "why": [
+      "Romantic poets and ocean theme",
+      "Small literary charity in the UK",
+      "One poem or a short essay"
+    ]
+  },
+  {
+    "id": "blue-planet-awareness",
+    "name": "Blue Planet Awareness Contest",
+    "sponsor": "Bow Seat",
+    "amount": 1000,
+    "amountNote": "Top award. Smaller awards too",
+    "deadline": "2027-06-07",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "creative",
+    "about": "Make art, writing, a performance, film or multimedia about environmental disinformation. Ages 15 to 18 compete in the senior division, alone or in a group. Work made with AI is not allowed.",
+    "needs": [
+      "Original piece made since September 2026",
+      "Written reflections of 100 to 300 words",
+      "Adult sponsor's contact information",
+      "Free online account"
+    ],
+    "url": "https://bowseat.org/programs/blue-planet-awareness-contest/how-to-enter/",
+    "sourceURL": "https://bowseat.org/programs/blue-planet-awareness-contest/contest-overview/",
+    "narrow": 0.45,
+    "small": 0.5,
+    "effort": 0.6,
+    "why": [
+      "One environmental theme",
+      "Nonprofit, but entries come from worldwide",
+      "Original piece plus reflections"
+    ]
   }
 ]
