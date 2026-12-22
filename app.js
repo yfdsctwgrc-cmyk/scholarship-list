@@ -52,7 +52,7 @@ const V = {
     const all = shown(), pages = Math.max(1, Math.ceil(all.length / 4)), s = db.set;
     const asList = s.asList || parseFloat(getComputedStyle(document.documentElement).fontSize) >= 22;
     const four = asList ? [] : all.slice(page % pages * 4, page % pages * 4 + 4).sort((a, b) => (b.amount ?? 0) - (a.amount ?? 0));
-    const rest = all.filter(l => !four.includes(l)), fresh = db.fresh.filter(id => get(id) && L.isOpen(get(id))), n = L.filterCount(s);
+    const rest = all.filter(l => !four.includes(l)), fresh = db.fresh.filter(id => get(id) && L.isOpen(get(id)) && L.canEnter(get(id), db.set.home)), n = L.filterCount(s);
     const card = started() ? '' : `<a class="notice" href="#/me">${icon('card')}<span>Add your details once, then copy them into any form</span></a>`;
     const add = installed || db.hideInstall ? '' : `<div class="hint"><a href="#/install">Put Dibs on your Home Screen</a><button class="tool" data-act="hide-install" aria-label="Hide this tip">${icon('close')}</button></div>`;
     const news = fresh.length ? `<a class="hint" href="#/new"><span>${fresh.length} new ${fresh.length === 1 ? 'scholarship' : 'scholarships'}</span>${icon('next')}</a>` : '';
@@ -68,14 +68,14 @@ const V = {
         + card + (rest.length ? `${asList ? '' : '<h2 class="more">More finds</h2>'}<div class="finds">${rest.map(row).join('')}</div>` : ''));
   },
   new() {
-    const ls = L.sorted(db.fresh.map(get).filter(l => l && L.isOpen(l)), 'newest', db.set.weights);
+    const ls = L.sorted(db.fresh.map(get).filter(l => l && L.isOpen(l) && L.canEnter(l, db.set.home)), 'newest', db.set.weights);
     return head('New', { back: '#/find' }) + (ls.length ? `<div class="finds">${ls.map(row).join('')}</div><div class="end"><button class="plain" data-act="seen">Mark all as seen</button></div>` : empty('All caught up', 'New finds are usually added on Sundays.', '#/find', 'Find scholarships'));
   },
   s(id) {
     const l = get(id);
     if (!l) return head('Scholarship', { back: '#/find' }) + empty('No longer listed', 'This scholarship was removed.', '#/find', 'Find scholarships');
     if (db.fresh.includes(id)) { db.fresh = db.fresh.filter(x => x !== id); save(); }
-    const st = db.tracked[id]?.stage, f = L.fit(l, db.profile), w = wax(l);
+    const st = db.tracked[id]?.stage, f = L.fit(l, db.profile, db.set.home), w = wax(l);
     return `<article class="detail" style="--wax:${w}"><div class="sheet"><header class="bar"><button class="tool" data-act="back" data-to="#/find" aria-label="Back">${icon('back')}</button><div class="tools"><button class="tool" data-act="share" data-id="${id}" aria-label="Share">${icon('share')}</button>
       ${!st || st === 'saved' ? `<button class="tool" data-act="save" data-id="${id}" aria-pressed="${!!st}" aria-label="Save">${icon(st ? 'saved' : 'bookmark')}</button>` : ''}</div></header>
       <p class="amount ${l.amount ? '' : 'words'}" data-fit>${L.amountText(l)}</p>${l.amountNote ? `<p class="note">${esc(l.amountNote)}</p>` : ''}<h1 tabindex="-1">${esc(l.name)}</h1><p class="note">${esc(l.sponsor)}</p></div>
@@ -143,6 +143,7 @@ const V = {
     const s = db.set, some = [500, 1000, 2500, 5000, 10000, 25000];
     return head('Sort and filter', { back: '#/find', tools: '<button class="plain" data-act="clear">Clear</button>' }) + `<div class="form">`
       + group('', pick('Sort by', 'data-pick="sort"', Object.entries(L.SORTS), s.sort) + toggle('Show as a list', 'asList', s.asList))
+      + group('', pick('Home state', 'data-pick="home"', [['', 'Not set'], ...Object.entries(L.STATES)], s.home), "Hides scholarships that students in your state can't enter. Clear leaves this as it is.")
       + group('', toggle('Open for 6 months or more', 'sixMonths', s.sixMonths) + `<label class="r slide"><span>Overlooked score</span><output>${s.minScore ? s.minScore + ' or more' : 'Any'}</output><input type="range" min="0" max="90" step="5" value="${s.minScore}" data-range="minScore"></label>` + pick('Award', 'data-pick="minAmount"', [[0, 'Any'], ...some.map(n => [n, L.money(n) + ' or more'])], s.minAmount),
         'Six months is based on the day a sponsor opened entries. Scholarships with no opening date are hidden when this is on.')
       + group("What you'd send", Object.entries(L.KINDS).map(([k, t]) => toggle(t, 'kind:' + k, s.kinds.includes(k))).join(''))

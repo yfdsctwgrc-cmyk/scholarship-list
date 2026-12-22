@@ -4,7 +4,8 @@ from datetime import date
 
 KINDS = {"essay", "video", "project", "creative", "application", "noEssay"}
 NEED = ["id", "name", "sponsor", "added", "checked", "kind", "about", "needs", "url", "sourceURL", "narrow", "small", "effort", "why"]
-OPTIONAL = ["amount", "amountNote", "opened", "opens", "opensNote", "deadline", "deadlineNote", "isForm", "citizen", "minGPA", "maxIncome"]
+OPTIONAL = ["amount", "amountNote", "opened", "opens", "opensNote", "deadline", "deadlineNote", "isForm", "citizen", "minGPA", "maxIncome", "states"]
+STATES = set("AL AK AS AZ AR CA CO CT DE FL GA GU HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND MP OH OK OR PA PR RI SC SD TN TX VI UT VT VA WA DC WV WI WY".split())
 bad = []
 items = json.load(open("listings.json"))
 if not isinstance(items, list) or not items:
@@ -38,6 +39,8 @@ for l in items:
     for k in ("amount", "maxIncome"):
         if l.get(k) is not None and (type(l[k]) is not int or l[k] <= 0):
             bad.append(f"{n}: {k} must be a whole number")
+    if "states" in l and not (isinstance(l["states"], list) and l["states"] and set(map(str, l["states"])) <= STATES):
+        bad.append(f"{n}: states must list two-letter codes such as NY")
 if len(sys.argv) > 1:
     gone = {l["id"] for l in json.load(open(sys.argv[1]))} - set(ids)
     bad += [f"{i}: was removed or renamed, keep it" for i in sorted(gone)]

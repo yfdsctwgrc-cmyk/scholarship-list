@@ -1161,7 +1161,8 @@
       "Safe driving ads only",
       "Regional group with a national contest",
       "A short, polished video"
-    ]
+    ],
+    "states": ["AL", "AZ", "AR", "CA", "CO", "CT", "DE", "FL", "GA", "ID", "IL", "IN", "IA", "KS", "KY", "LA", "ME", "MD", "MA", "MI", "MN", "MS", "MO", "MT", "NE", "NV", "NH", "NJ", "NM", "NY", "NC", "ND", "OH", "OK", "OR", "PA", "RI", "SC", "SD", "TN", "TX", "UT", "VT", "VA", "WA", "DC", "WV", "WI", "WY"]
   },
   {
     "id": "edison-pitch",
@@ -1217,7 +1218,8 @@
       "New Hampshire juniors and seniors only",
       "State bar charity",
       "A legal-style essay"
-    ]
+    ],
+    "states": ["NH"]
   },
   {
     "id": "rodrigue-art-song",
@@ -1243,7 +1245,8 @@
       "Louisiana juniors and seniors only",
       "State arts foundation",
       "A finished artwork or song"
-    ]
+    ],
+    "states": ["LA"]
   },
   {
     "id": "mayflower-ny-essay",
@@ -1268,7 +1271,8 @@
       "New York juniors and seniors only",
       "Small heritage society",
       "Just one page"
-    ]
+    ],
+    "states": ["NY"]
   },
   {
     "id": "ninth-circuit-civics",
@@ -1296,6 +1300,7 @@
       "Western states only",
       "Local round first, with its own prizes",
       "Researched essay or video"
-    ]
+    ],
+    "states": ["AK", "AZ", "CA", "GU", "HI", "ID", "MP", "MT", "NV", "OR", "WA"]
   }
 ]

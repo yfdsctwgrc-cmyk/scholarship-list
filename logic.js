@@ -1,8 +1,9 @@
 // Rules shared with the iPhone app (Dibs/Shared/Models.swift). No page code here, so test.html can check it.
 export const KINDS = { essay: 'Essay', video: 'Video', project: 'Project', creative: 'Creative', application: 'Full application', noEssay: 'No essay' };
 export const SORTS = { overlooked: 'Most overlooked', newest: 'Newest', dueSoon: 'Due soonest', amount: 'Biggest award' };
+export const STATES = Object.fromEntries('AL Alabama,AK Alaska,AS American Samoa,AZ Arizona,AR Arkansas,CA California,CO Colorado,CT Connecticut,DE Delaware,FL Florida,GA Georgia,GU Guam,HI Hawaii,ID Idaho,IL Illinois,IN Indiana,IA Iowa,KS Kansas,KY Kentucky,LA Louisiana,ME Maine,MD Maryland,MA Massachusetts,MI Michigan,MN Minnesota,MS Mississippi,MO Missouri,MT Montana,NE Nebraska,NV Nevada,NH New Hampshire,NJ New Jersey,NM New Mexico,NY New York,NC North Carolina,ND North Dakota,MP Northern Marianas,OH Ohio,OK Oklahoma,OR Oregon,PA Pennsylvania,PR Puerto Rico,RI Rhode Island,SC South Carolina,SD South Dakota,TN Tennessee,TX Texas,VI U.S. Virgin Islands,UT Utah,VT Vermont,VA Virginia,WA Washington,DC Washington DC,WV West Virginia,WI Wisconsin,WY Wyoming'.split(',').map(s => [s.slice(0, 2), s.slice(3)]));
 export const WEIGHTS = { narrow: 1, small: 1, effort: 0.8, age: 0.8 };
-export const defaults = () => ({ sort: 'overlooked', kinds: Object.keys(KINDS), minScore: 0, minAmount: 0, sixMonths: false, hideNeed: false, hideUnopened: false,
+export const defaults = () => ({ sort: 'overlooked', kinds: Object.keys(KINDS), minScore: 0, minAmount: 0, sixMonths: false, hideNeed: false, hideUnopened: false, home: '',
   weights: { ...WEIGHTS }, theme: 'glacier', matchSystem: false, motion: 1, asList: false });
 
 const isDay = s => typeof s === 'string' && /^\d{4}-\d\d-\d\d$/.test(s) && !isNaN(day(s));
@@ -57,7 +58,9 @@ export function sorted(ls, sort, w, now) {
     amount: (a, b) => (b.amount ?? 0) - (a.amount ?? 0) || by(a, b),
   }[sort] ?? by);
 }
-export const visible = (all, s, now = new Date()) => sorted(all.filter(l => isOpen(l, now) && s.kinds.includes(l.kind) && score(l, s.weights, now) >= s.minScore
+/** False only when this person set a home state and the sponsor leaves it out. */
+export const canEnter = (l, home) => !home || !l.states || l.states.includes(home);
+export const visible = (all, s, now = new Date()) => sorted(all.filter(l => isOpen(l, now) && canEnter(l, s.home) && s.kinds.includes(l.kind) && score(l, s.weights, now) >= s.minScore
   && (!s.minAmount || (l.amount ?? 0) >= s.minAmount) && (!s.sixMonths || (daysListed(l, now) ?? 0) >= 180)
   && (!s.hideNeed || l.maxIncome == null) && (!s.hideUnopened || !notOpenYet(l, now))), s.sort, s.weights, now);
 export const filterCount = s => [s.kinds.length < Object.keys(KINDS).length, s.minScore, s.minAmount, s.sixMonths, s.hideNeed, s.hideUnopened].filter(Boolean).length;
@@ -68,7 +71,8 @@ export function parseList(raw) {
   const text = (...v) => v.every(x => typeof x === 'string' && x), part = v => typeof v === 'number' && v >= 0 && v <= 1;
   return raw.filter(l => l && text(l.id, l.name, l.sponsor, l.about) && /^[\w-]+$/.test(l.id) && KINDS[l.kind] && link(l.url) && isDay(l.added)
     && Array.isArray(l.needs) && l.needs.every(x => text(x)) && Array.isArray(l.why) && l.why.every(x => text(x)) && part(l.narrow) && part(l.small) && part(l.effort)
-    && ['opened', 'opens', 'deadline', 'checked'].every(k => l[k] == null || isDay(l[k])) && ['amount', 'minGPA', 'maxIncome'].every(k => l[k] == null || typeof l[k] === 'number'));
+    && ['opened', 'opens', 'deadline', 'checked'].every(k => l[k] == null || isDay(l[k])) && ['amount', 'minGPA', 'maxIncome'].every(k => l[k] == null || typeof l[k] === 'number')
+    && (l.states == null || Array.isArray(l.states) && l.states.length && l.states.every(x => STATES[x])));
 }
 /** New entries win, but the day this person first saw one is kept. `fresh` is empty on the very first load. */
 export function merge(old, incoming, today = iso()) {
@@ -82,8 +86,9 @@ export function merge(old, incoming, today = iso()) {
   return { all: [...map.values()], fresh };
 }
 
-export function fit(l, p) {
+export function fit(l, p, home) {
   const r = [];
+  if (l.states) r.push(!home ? ['Only open in some states. Set your home state in filters', 'ask'] : canEnter(l, home) ? [`Open to students in ${STATES[home]}`, 'ok'] : [`Not open to students in ${STATES[home]}`, 'warn']);
   if (l.citizen) r.push(!p.citizen ? ['Citizenship or residency rules apply. Add yours in Me', 'ask'] : p.citizen === 'Other' ? ['Check the citizenship rules first', 'warn']
     : [`Check your status against the rules: ${p.citizen}`, p.citizen === 'U.S. citizen' ? 'ok' : 'ask']);
   if (l.minGPA != null) { const g = parseFloat(p.gpa); r.push(isNaN(g) ? [`GPA of ${l.minGPA} or higher`, 'ask'] : [`GPA of ${l.minGPA} or higher. Yours is ${g}`, g >= l.minGPA ? 'ok' : 'warn']); }
