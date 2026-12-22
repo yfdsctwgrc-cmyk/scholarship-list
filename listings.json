@@ -1,0 +1,430 @@
+[
+  {
+    "id": "grhs-essay",
+    "name": "Germans from Russia Youth Essay",
+    "sponsor": "Germans from Russia Heritage Society",
+    "amount": null,
+    "amountNote": "Prize not listed online",
+    "deadline": "2027-03-31",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "essay",
+    "about": "A heritage society's youth essay contest. The 2027 theme is Giant Steppes Toward Freedom. You don't have to be a member. The grade range is in the entry form, so check it first.",
+    "needs": [
+      "Entry form",
+      "Essay on the 2027 theme"
+    ],
+    "url": "https://www.grhs.org/",
+    "sourceURL": "https://www.grhs.org/",
+    "narrow": 0.75,
+    "small": 0.95,
+    "effort": 0.6,
+    "why": [
+      "One specific history topic",
+      "Small heritage society",
+      "Needs a researched essay"
+    ]
+  },
+  {
+    "id": "apprentice-ecologist",
+    "name": "Apprentice Ecologist",
+    "sponsor": "Nicodemus Wilderness Project",
+    "amount": 1750,
+    "amountNote": "Split across three scholarships",
+    "deadline": "2027-08-31",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "project",
+    "about": "Lead or join a project that helps the environment, then send a photo and an essay about it. Open to the class of 2028.",
+    "needs": [
+      "Environmental project",
+      "Photo of the project",
+      "Essay, usually 750 to 1,500 words",
+      "Volunteer count and hours"
+    ],
+    "url": "https://www.wildernessproject.org/volunteer_apprentice_ecologist.php",
+    "sourceURL": "https://www.wildernessproject.org/volunteer_apprentice_ecologist.php",
+    "narrow": 0.5,
+    "small": 0.9,
+    "effort": 0.7,
+    "why": [
+      "You need a hands-on project",
+      "Small nonprofit",
+      "Project plus essay"
+    ]
+  },
+  {
+    "id": "we-the-future",
+    "name": "We The Future Contest",
+    "sponsor": "Constituting America",
+    "amount": 2000,
+    "amountNote": "Top prize, varies by category",
+    "opened": "2026-06-01",
+    "deadline": "2027-05-31",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "creative",
+    "about": "Make something about the Constitution: an essay, song, short film, PSA, artwork or STEM project. High school entries are grades 9 to 12. Read the official rules for your category.",
+    "needs": [
+      "Entry in one category",
+      "Name, age and grade on the entry",
+      "Parent consent"
+    ],
+    "url": "https://constitutingamerica.org/enter/",
+    "sourceURL": "https://constitutingamerica.org/contest-categories-new/",
+    "narrow": 0.2,
+    "small": 0.6,
+    "effort": 0.6,
+    "why": [
+      "Open to all high schoolers",
+      "Mid-size nonprofit",
+      "Needs an original piece"
+    ]
+  },
+  {
+    "id": "stockholm-water",
+    "name": "Stockholm Junior Water Prize",
+    "sponsor": "Water Environment Federation",
+    "amount": 10000,
+    "amountNote": "U.S. winner",
+    "opens": "2027-01-04",
+    "opensNote": "Opens in January, exact day not posted",
+    "deadline": "2027-04-01",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "project",
+    "about": "For students in grades 9 to 12 with a water science research project. You must be 15 by August 1 of the competition year. State winners go on to the national round.",
+    "needs": [
+      "Water science project",
+      "Research paper under 2 MB",
+      "Online entry form"
+    ],
+    "url": "https://www.wef.org/sjwp",
+    "sourceURL": "https://www.wef.org/community/sjwp-eligibility-and-entry-requirements/",
+    "narrow": 0.6,
+    "small": 0.5,
+    "effort": 0.95,
+    "why": [
+      "Water research only",
+      "Professional association",
+      "Needs a full research project"
+    ]
+  },
+  {
+    "id": "community-impact",
+    "name": "Community Impact Contest",
+    "sponsor": "Bill of Rights Institute",
+    "amount": 10000,
+    "amountNote": "Grand prize",
+    "opened": "2026-09-11",
+    "deadline": "2027-04-19",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "project",
+    "about": "Show how your own project made your community better. For ages 13 to 19 enrolled in middle or high school. Groups of up to five can enter and split the prize.",
+    "needs": [
+      "Pitch video",
+      "Impact summary",
+      "Reflection essay",
+      "Project visuals"
+    ],
+    "url": "https://billofrightsinstitute.org/community-impact-contest-application/",
+    "sourceURL": "https://billofrightsinstitute.org/community-impact-contest/",
+    "narrow": 0.2,
+    "small": 0.45,
+    "effort": 0.8,
+    "why": [
+      "Open to most students",
+      "Mid-size nonprofit",
+      "Four pieces to submit"
+    ]
+  },
+  {
+    "id": "barron-prize",
+    "name": "Gloria Barron Prize",
+    "sponsor": "Young Heroes Project",
+    "amount": 10000,
+    "amountNote": "For each winner",
+    "opens": "2027-01-07",
+    "deadline": "2027-03-15",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "project",
+    "about": "For young people 8 to 18 who started and lead a service project. The March date is the pre-application. The full application is due April 15.",
+    "needs": [
+      "Service project you started",
+      "Pre-application",
+      "Two recommendation letters",
+      "Full application by April 15"
+    ],
+    "url": "https://barronprize.org/apply/",
+    "sourceURL": "https://barronprize.org/faqs/",
+    "narrow": 0.5,
+    "small": 0.35,
+    "effort": 0.9,
+    "why": [
+      "You must lead your own project",
+      "Focused nonprofit",
+      "Two rounds and two letters"
+    ]
+  },
+  {
+    "id": "sar-knight",
+    "name": "SAR High School Essay Contest",
+    "sponsor": "Sons of the American Revolution",
+    "amount": null,
+    "amountNote": "Prize not listed online",
+    "deadline": "2027-03-15",
+    "deadlineNote": "National date. Many state deadlines are December 31, so contact your chapter first.",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "essay",
+    "about": "Write about a person, event or idea from the American Revolution, the Declaration or the Constitution. Open to grades 9 to 12. You enter through a local chapter.",
+    "needs": [
+      "Local chapter contact",
+      "Essay, 800 to 1,200 words",
+      "Sources",
+      "Application and release form"
+    ],
+    "url": "https://www.sar.org/sar-high-school-essay-contest/",
+    "sourceURL": "https://www.sar.org/sar-high-school-essay-contest/",
+    "narrow": 0.35,
+    "small": 0.55,
+    "effort": 0.75,
+    "why": [
+      "One period of history",
+      "Run by local chapters",
+      "Sourced essay"
+    ],
+    "citizen": true
+  },
+  {
+    "id": "optimist-essay",
+    "name": "Optimist Essay Contest",
+    "sponsor": "Optimist International",
+    "amount": 2500,
+    "amountNote": "District level",
+    "opened": "2026-10-01",
+    "deadline": "2027-02-01",
+    "deadlineNote": "Each club sets its own date, usually by early February. Ask yours.",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "essay",
+    "about": "This year's topic is Finding My Voice in a World Full of Noise. You enter through a local Optimist club. Open to students under 19 who haven't finished high school.",
+    "needs": [
+      "Local club contact",
+      "Essay on this year's topic",
+      "Entry form"
+    ],
+    "url": "https://www.optimist.org/essay",
+    "sourceURL": "https://www.optimist.org/essay",
+    "narrow": 0.15,
+    "small": 0.65,
+    "effort": 0.35,
+    "why": [
+      "Open to most students",
+      "Entered through local clubs",
+      "One essay"
+    ]
+  },
+  {
+    "id": "stossel-video",
+    "name": "Stossel Video Contest",
+    "sponsor": "Stossel in the Classroom",
+    "amount": 2500,
+    "amountNote": "First place",
+    "deadline": "2027-03-12",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "video",
+    "about": "Make a 1 to 3 minute video on one of four current issues. High school entries are grades 9 to 12.",
+    "needs": [
+      "Video, 1 to 3 minutes",
+      "Unlisted link that isn't private",
+      "Entry form"
+    ],
+    "url": "https://stosselintheclassroom.org/submit-video-student",
+    "sourceURL": "https://stosselintheclassroom.org/video-contest/",
+    "narrow": 0.2,
+    "small": 0.4,
+    "effort": 0.65,
+    "why": [
+      "Open to all high schoolers",
+      "Mid-size nonprofit",
+      "Needs a finished video"
+    ],
+    "isForm": true
+  },
+  {
+    "id": "stossel-essay",
+    "name": "Stossel Essay Contest",
+    "sponsor": "Stossel in the Classroom",
+    "amount": 2500,
+    "amountNote": "First place",
+    "deadline": "2027-03-12",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "essay",
+    "about": "Answer one of four prompts in 500 to 1,000 words. AI-written essays are disqualified. Finalists do a short remote interview in May.",
+    "needs": [
+      "Essay, 500 to 1,000 words",
+      "Entry form"
+    ],
+    "url": "https://stosselintheclassroom.org/submit-essay-student",
+    "sourceURL": "https://stosselintheclassroom.org/essay-contest/",
+    "narrow": 0.15,
+    "small": 0.4,
+    "effort": 0.35,
+    "why": [
+      "Open to all high schoolers",
+      "Mid-size nonprofit",
+      "One essay"
+    ],
+    "isForm": true
+  },
+  {
+    "id": "davidson-fellows",
+    "name": "Davidson Fellows",
+    "sponsor": "Davidson Institute",
+    "amount": 100000,
+    "amountNote": "Top award. Others are $50,000 and $25,000",
+    "deadline": "2027-02-17",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "project",
+    "about": "For students 18 or younger who have finished a significant piece of work. Judged on the work, not your grade level.",
+    "needs": [
+      "Finished project",
+      "Project description",
+      "Two nominators",
+      "Parent approval form"
+    ],
+    "url": "https://www.davidsongifted.org/gifted-programs/fellows-scholarship/eligibility/how-to-apply/",
+    "sourceURL": "https://www.davidsongifted.org/gifted-programs/fellows-scholarship/eligibility/how-to-apply/",
+    "narrow": 0.5,
+    "small": 0.15,
+    "effort": 1.0,
+    "why": [
+      "Major finished work only",
+      "Well-known program",
+      "The most work on this list"
+    ],
+    "citizen": true
+  },
+  {
+    "id": "studentcam",
+    "name": "C-SPAN StudentCam",
+    "sponsor": "C-SPAN",
+    "amount": 5000,
+    "amountNote": "Grand prize",
+    "deadline": "2027-01-20",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "video",
+    "about": "Make a 5 to 6 minute documentary pitching the issue you would take on in Congress. Work alone or in a team of up to three.",
+    "needs": [
+      "Documentary, 5 to 6 minutes",
+      "C-SPAN clips",
+      "More than one viewpoint",
+      "Works cited"
+    ],
+    "url": "https://www.studentcam.org/",
+    "sourceURL": "https://www.studentcam.org/prizes/",
+    "narrow": 0.2,
+    "small": 0.15,
+    "effort": 0.85,
+    "why": [
+      "Open to grades 6 to 12",
+      "National network",
+      "Needs a documentary"
+    ]
+  },
+  {
+    "id": "horatio-alger",
+    "name": "Horatio Alger National",
+    "sponsor": "Horatio Alger Association",
+    "amount": 25000,
+    "amountNote": "105 awards",
+    "opened": "2026-12-01",
+    "deadline": "2027-03-01",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "application",
+    "about": "For juniors who have faced real hardship and plan on a bachelor's degree. One application also counts for your state's award.",
+    "needs": [
+      "Two short essays",
+      "Counselor form",
+      "Support form from an unrelated adult",
+      "Transcript with fall grades",
+      "Proof of family income"
+    ],
+    "url": "https://horatioalger.org/scholarships/",
+    "sourceURL": "https://horatioalger.org/scholarships-and-services/undergraduate-scholarships/",
+    "narrow": 0.45,
+    "small": 0.05,
+    "effort": 0.5,
+    "why": [
+      "Juniors with financial need only",
+      "Nationally known",
+      "Several forms and a transcript"
+    ],
+    "citizen": true,
+    "minGPA": 2.5,
+    "maxIncome": 100000
+  },
+  {
+    "id": "broad-horizons",
+    "name": "Broad Horizons",
+    "sponsor": "Scholarships360",
+    "amount": 1000,
+    "amountNote": "One award",
+    "opened": "2026-07-17",
+    "deadline": "2027-06-30",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "essay",
+    "about": "Juniors only. Answer one question in 100 words or fewer: what have you done in the past year to broaden your horizons?",
+    "needs": [
+      "Scholarships360 account",
+      "100-word answer"
+    ],
+    "url": "https://scholarships360.org/scholarships/search/broad-horizons-scholarship-for-high-school-juniors/",
+    "sourceURL": "https://scholarships360.org/scholarships/search/broad-horizons-scholarship-for-high-school-juniors/",
+    "narrow": 0.3,
+    "small": 0.2,
+    "effort": 0.05,
+    "why": [
+      "Juniors only",
+      "Large scholarship site",
+      "Takes a few minutes"
+    ],
+    "citizen": true
+  },
+  {
+    "id": "bigfuture-2028",
+    "name": "BigFuture Scholarships",
+    "sponsor": "College Board",
+    "amount": 40000,
+    "amountNote": "Top prize. Others are $500",
+    "deadline": "2027-06-30",
+    "deadlineNote": "For the college list step. The career list step runs to November 30, 2027.",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "noEssay",
+    "about": "A drawing for the class of 2028. Each planning step you finish on BigFuture enters you, starting with a list of three or more colleges.",
+    "needs": [
+      "College Board account",
+      "College list with three or more schools"
+    ],
+    "url": "https://bigfuture.collegeboard.org/pay-for-college/bigfuture-scholarships-2028",
+    "sourceURL": "https://bigfuture.collegeboard.org/pay-for-college/bigfuture-scholarships",
+    "narrow": 0.1,
+    "small": 0.0,
+    "effort": 0.1,
+    "why": [
+      "Open to the whole class",
+      "Very well known",
+      "Takes a few minutes"
+    ]
+  }
+]
