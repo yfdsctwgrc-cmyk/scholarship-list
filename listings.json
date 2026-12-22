@@ -533,5 +533,769 @@
       "Nonprofit, but entries come from worldwide",
       "Original piece plus reflections"
     ]
+  },
+  {
+    "id": "chci-nextgen",
+    "name": "NextGen Latino Leadership Program",
+    "sponsor": "Congressional Hispanic Caucus Institute",
+    "amountNote": "Free week in Washington, DC. No cash",
+    "opened": "2026-08-15",
+    "deadline": "2027-01-15",
+    "deadlineNote": "Closes at 11:59pm Eastern.",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "application",
+    "about": "A free week in Washington, DC for Latino students now in 10th or 11th grade. Travel, lodging, meals and activities are covered. It's a leadership program, not cash. Students with financial need get preference.",
+    "needs": [
+      "Online application with essays",
+      "High school transcript",
+      "Recommendation",
+      "Resume",
+      "Parent or guardian's permission"
+    ],
+    "url": "https://chci.org/programs/nextgen/",
+    "sourceURL": "https://chci.org/programs/nextgen/",
+    "narrow": 0.65,
+    "small": 0.3,
+    "effort": 0.75,
+    "why": [
+      "Latino 10th and 11th graders only",
+      "Well-known national program",
+      "Essays, transcript and recommendation"
+    ]
+  },
+  {
+    "id": "sphinx-academy",
+    "name": "Sphinx Performance Academy",
+    "sponsor": "Sphinx Organization",
+    "amountNote": "Full scholarship to a summer program. No cash",
+    "deadline": "2027-02-14",
+    "deadlineNote": "The page says applications will open soon. Check your age on the program dates.",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "application",
+    "about": "A full-scholarship summer program for string players ages 11 to 17, from a group that supports Black and Latino classical musicians. Covers tuition, room and board for about two weeks in Boston or Boulder. You pay your own travel.",
+    "needs": [
+      "Violin, viola, cello or bass",
+      "Online application",
+      "Audition material. Check the application for the exact list"
+    ],
+    "url": "https://www.sphinxmusic.org/sphinx-performance-academy",
+    "sourceURL": "https://www.sphinxmusic.org/sphinx-performance-academy",
+    "narrow": 0.9,
+    "small": 0.6,
+    "effort": 0.9,
+    "why": [
+      "Teen string players only",
+      "Arts nonprofit with limited places",
+      "Needs a prepared audition"
+    ]
+  },
+  {
+    "id": "la-excelencia-latina",
+    "name": "La Excelencia Latina Student Award",
+    "sponsor": "National Association for Gifted Children",
+    "amount": 300,
+    "opens": "2027-03-20",
+    "opensNote": "Opens in spring 2027, exact day not posted",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "application",
+    "about": "For gifted students in grades 6 to 12, co-sponsored by the group's Hispanic and Latino network. You must meet at least three of its criteria, such as a top 5% test score, a major award, or skipping a grade.",
+    "needs": [
+      "Personal statement of up to three pages",
+      "Proof for each of the three criteria",
+      "Two nominating letters"
+    ],
+    "url": "https://www.nagc.org/la-excelencia-latina-student-scholarship-award",
+    "sourceURL": "https://www.nagc.org/la-excelencia-latina-student-scholarship-award",
+    "narrow": 0.85,
+    "small": 0.85,
+    "effort": 0.85,
+    "why": [
+      "Gifted students, Latino focus",
+      "Small award from a teaching association",
+      "Statement, evidence and two letters"
+    ]
+  },
+  {
+    "id": "albricias-shh",
+    "name": "Albricias Awards",
+    "sponsor": "Sociedad Honoraria Hisp\u00e1nica",
+    "amount": 250,
+    "amountNote": "First place in each category. Then $100 and $50",
+    "deadline": "2027-06-01",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "creative",
+    "about": "Prizes for poetry, prose, art or photography in the Spanish honor society's student journal. The theme is literature in Spanish and Portuguese. You must be an inducted member of your school's chapter.",
+    "needs": [
+      "Spanish honor society membership",
+      "Original poem, prose, art or photo on the theme",
+      "Release form signed by you, a parent and your chapter sponsor"
+    ],
+    "url": "https://www.aatspshh.org/albricias",
+    "sourceURL": "https://www.aatspshh.org/student-scholarships",
+    "narrow": 0.9,
+    "small": 0.85,
+    "effort": 0.45,
+    "why": [
+      "Spanish honor society members only",
+      "Small student journal",
+      "One short piece plus a form"
+    ]
+  },
+  {
+    "id": "hsf-yli",
+    "name": "HSF Youth Leadership Institute",
+    "sponsor": "Hispanic Scholarship Fund",
+    "amountNote": "Free program with housing and meals. No cash",
+    "deadlineNote": "HSF's page doesn't give the 2027 date. Make an account now so you don't miss it.",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "application",
+    "about": "A free college prep program for juniors of Hispanic heritage, with online days and five days on a campus. HSF covers housing and meals, and airfare if you need it. You need an unweighted GPA above 3.0. It doesn't pay cash.",
+    "needs": [
+      "Free myHSF account set to High School Junior",
+      "YLI student application"
+    ],
+    "url": "https://www.hsf.net/youth-leadership-institute",
+    "sourceURL": "https://www.hsf.net/youth-leadership-institute",
+    "citizen": true,
+    "minGPA": 3.0,
+    "narrow": 0.55,
+    "small": 0.1,
+    "effort": 0.55,
+    "why": [
+      "Juniors of Hispanic heritage only",
+      "Large, highly selective national fund",
+      "Full application"
+    ]
+  },
+  {
+    "id": "moving-mountains",
+    "name": "Moving Mountains Scholarship",
+    "sponsor": "Scholarships360",
+    "amount": 1000,
+    "opened": "2026-12-02",
+    "deadline": "2027-10-15",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "essay",
+    "about": "For Hispanic and Latino students, from high school through graduate school. Write up to 250 words about something you achieved through hard work. The site favors students who use it to apply for more scholarships.",
+    "needs": [
+      "Free Scholarships360 account",
+      "Answer of up to 250 words"
+    ],
+    "url": "https://scholarships360.org/scholarships/search/moving-mountains-scholarship-for-hispanic-students/",
+    "sourceURL": "https://scholarships360.org/scholarships/search/moving-mountains-scholarship-for-hispanic-students/",
+    "citizen": true,
+    "narrow": 0.4,
+    "small": 0.2,
+    "effort": 0.15,
+    "why": [
+      "Hispanic and Latino students, any grade",
+      "Popular scholarship site",
+      "Only 250 words"
+    ]
+  },
+  {
+    "id": "aoh-irish-history",
+    "name": "Irish History Essay Contest",
+    "sponsor": "Ancient Order of Hibernians",
+    "amount": 3000,
+    "amountNote": "Second place gets $1,500",
+    "opened": "2026-12-02",
+    "deadline": "2027-04-15",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "essay",
+    "about": "Write about Irish soldiers who served in other countries' armies. Only 11th and 12th graders in the US and its territories can enter, and you don't need Irish roots. Wikipedia can't be a source, and AI text is not allowed.",
+    "needs": [
+      "Essay of 1,000 to 1,200 words in Word format",
+      "Bibliography",
+      "Entry form signed by you and a parent"
+    ],
+    "url": "https://aoh.com/2026/12/02/2027-history-essay-contest/",
+    "sourceURL": "https://aoh.com/2026/12/02/2027-history-essay-contest/",
+    "narrow": 0.75,
+    "small": 0.75,
+    "effort": 0.75,
+    "why": [
+      "One narrow history topic",
+      "Heritage group, juniors and seniors only",
+      "Researched essay with sources"
+    ]
+  },
+  {
+    "id": "sejong-sijo",
+    "name": "Sejong Sijo Competition",
+    "sponsor": "Sejong Cultural Society",
+    "amount": 500,
+    "amountNote": "Then $400 and $300",
+    "deadline": "2027-02-28",
+    "deadlineNote": "Closes at 11:59pm Central.",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "creative",
+    "about": "Write one sijo, a three-line Korean poem, in English on any topic. Open to everyone in the US and Canada age 18 or younger who isn't in college. One entry each, and it can't have been posted online before.",
+    "needs": [
+      "One original sijo in English",
+      "Online application"
+    ],
+    "url": "https://www.sejongculturalsociety.org/writing/current/sijo.php",
+    "sourceURL": "https://www.sejongculturalsociety.org/writing/current/sijo.php",
+    "narrow": 0.8,
+    "small": 0.7,
+    "effort": 0.2,
+    "why": [
+      "An unusual Korean poem form",
+      "Small cultural nonprofit",
+      "Just three lines"
+    ]
+  },
+  {
+    "id": "christophers-poster",
+    "name": "You Can Make a Difference Poster",
+    "sponsor": "The Christophers",
+    "amount": 1000,
+    "amountNote": "Then $500, $250 and up to five of $100",
+    "deadline": "2027-02-11",
+    "deadlineNote": "Mailed posters must be postmarked by this day.",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "creative",
+    "about": "Design a 16 by 20 inch poster showing that one person can change the world. For grades 9 to 12 living in the US. It must include the words You can make a difference. AI art is not allowed.",
+    "needs": [
+      "Original poster",
+      "Online entry for digital work, or mail for handmade work"
+    ],
+    "url": "https://www.christophers.org/poster-contest",
+    "sourceURL": "https://www.christophers.org/poster-contest",
+    "narrow": 0.4,
+    "small": 0.7,
+    "effort": 0.55,
+    "why": [
+      "One set theme for a poster",
+      "Small New York nonprofit",
+      "One finished piece of art"
+    ]
+  },
+  {
+    "id": "one-earth-film",
+    "name": "One Earth Young Filmmakers",
+    "sponsor": "One Earth Collective",
+    "amount": 1000,
+    "amountNote": "Top animation. The grades 9 to 11 film prize is $350, plus $350 for a cause you pick",
+    "deadline": "2027-06-25",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "video",
+    "about": "Make a 3 to 8 minute film about an environmental problem and a way to fix it. Grades 9 to 11 have their own category. Enter before you start 12th grade. Animations can be as short as 45 seconds and compete for $1,000.",
+    "needs": [
+      "Original film with a researched solution",
+      "FilmFreeway entry and permission form"
+    ],
+    "url": "https://www.oneearthfilmfest.org/contest-details",
+    "sourceURL": "https://www.oneearthfilmfest.org/contest-details",
+    "narrow": 0.6,
+    "small": 0.7,
+    "effort": 0.9,
+    "why": [
+      "Environmental films with a solution",
+      "Small Chicago film festival",
+      "Takes real filming and editing"
+    ]
+  },
+  {
+    "id": "agday-video",
+    "name": "National Ag Day Video Essay",
+    "sponsor": "Agriculture Council of America",
+    "amount": 1500,
+    "amountNote": "Then $1,000 and $500",
+    "deadline": "2027-02-05",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "video",
+    "about": "Make a video of two minutes or less on how technology will help agriculture strengthen rural America. For grades 9 to 12. You must be a US citizen who goes to school in the US.",
+    "needs": [
+      "Original video of up to two minutes",
+      "Entry form with your sources"
+    ],
+    "url": "https://www.agday.org/essay-contest",
+    "sourceURL": "https://www.agday.org/essay-contest",
+    "citizen": true,
+    "narrow": 0.65,
+    "small": 0.65,
+    "effort": 0.6,
+    "why": [
+      "Farm technology topic",
+      "Farming industry group",
+      "Short video with facts to back it up"
+    ]
+  },
+  {
+    "id": "starbridge-app",
+    "name": "Better Communities Scholarship",
+    "sponsor": "Starbridge",
+    "amount": 1500,
+    "amountNote": "Four winners",
+    "deadline": "2027-03-31",
+    "deadlineNote": "Closes at 11:59pm Pacific.",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "project",
+    "about": "Build a simple working app that helps a school, city or county, then pitch it in up to 500 words. For US residents in grades 9 to 12. You can use AI tools and don't need to know how to code. Your school wins $1,500 too.",
+    "needs": [
+      "Link to a working prototype",
+      "Pitch of up to 500 words",
+      "A parent's consent if you're under 18"
+    ],
+    "url": "https://starbridge.ai/scholarship",
+    "sourceURL": "https://starbridge.ai/scholarship",
+    "isForm": true,
+    "citizen": true,
+    "narrow": 0.55,
+    "small": 0.75,
+    "effort": 0.8,
+    "why": [
+      "Apps for public services",
+      "Small company, not a big name",
+      "You have to build something"
+    ]
+  },
+  {
+    "id": "nei-eye-future",
+    "name": "Eye on the Future Video Contest",
+    "sponsor": "National Eye Institute",
+    "amountNote": "Cash prize. The amount isn't on the contest page",
+    "opens": "2027-01-11",
+    "deadline": "2027-04-18",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "video",
+    "about": "Make a science video of 30 seconds to 3 minutes, alone or in a group of three. For grades 9 to 12. Only the first 150 entries are accepted, so enter early. Cash prizes are for US citizens and permanent residents.",
+    "needs": [
+      "Science video",
+      "Signed registration form",
+      "Sources for any media you use"
+    ],
+    "url": "https://www.nei.nih.gov/about/education-and-outreach/eye-future-teen-video-contest",
+    "sourceURL": "https://www.nei.nih.gov/about/education-and-outreach/eye-future-teen-video-contest/how-enter",
+    "citizen": true,
+    "narrow": 0.5,
+    "small": 0.85,
+    "effort": 0.6,
+    "why": [
+      "Science videos only",
+      "Never more than 150 entries",
+      "Short video and paperwork"
+    ]
+  },
+  {
+    "id": "kcc-jee-kyoto",
+    "name": "Kyoto Summer Essay Contest",
+    "sponsor": "KCC-JEE",
+    "amountNote": "Four weeks in Kyoto with flights and homestay. No cash",
+    "deadline": "2027-02-01",
+    "deadlineNote": "Closes at 11:59pm Central.",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "essay",
+    "about": "Two winners get flights to Japan, a homestay and four weeks of Japanese classes in Kyoto. You must be 16 by June 1, 2027 and have studied Japanese for at least a year by then. AI is not allowed.",
+    "needs": [
+      "Essay of 300 to 500 words on Japan and nature",
+      "Completed application",
+      "A passport if you win"
+    ],
+    "url": "https://www.kccjee.org/highschool-essay-contest-apply",
+    "sourceURL": "https://www.kccjee.org/highschool-essay-contest-apply",
+    "citizen": true,
+    "narrow": 0.95,
+    "small": 0.9,
+    "effort": 0.35,
+    "why": [
+      "Japanese language students only",
+      "Very small nonprofit",
+      "Only 500 words"
+    ]
+  },
+  {
+    "id": "caca-essay",
+    "name": "Chinese American Citizens Essay",
+    "sponsor": "Chinese American Citizens Alliance",
+    "amount": 1500,
+    "amountNote": "Then $1,000, $700 and ten of $100",
+    "deadline": "2027-02-27",
+    "deadlineNote": "Last day to register.",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "essay",
+    "about": "A timed essay of up to 500 words about the Chinese in the United States. Open to any student in grades 9 to 12, with no entry fee. You write it on March 13, 2027 at a local lodge or a place it picks, so check there's one near you.",
+    "needs": [
+      "Registration form by February 27",
+      "Time on March 13 to write in person"
+    ],
+    "url": "https://www.cacanational.org/programs/education/essay-contest",
+    "sourceURL": "https://www.cacanational.org/programs/education/essay-contest",
+    "narrow": 0.7,
+    "small": 0.7,
+    "effort": 0.6,
+    "why": [
+      "One community and its history",
+      "Only where there is a local lodge",
+      "You write in person on a set day"
+    ]
+  },
+  {
+    "id": "young-playwrights",
+    "name": "Young Playwrights Festival",
+    "sponsor": "The Blank Theatre",
+    "amountNote": "Professional production of your play. No cash listed",
+    "opens": "2027-01-05",
+    "deadline": "2027-03-15",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "creative",
+    "about": "Send in an original play or musical of any length. Winners work with a mentor and see their play staged by professionals in Hollywood. For writers 19 or younger who live or go to school in the US. AI is not allowed.",
+    "needs": [
+      "Original script with a title page and page numbers",
+      "Free Submittable account, or send it by mail"
+    ],
+    "url": "https://www.theblank.com/ypfsubmissions",
+    "sourceURL": "https://www.theblank.com/ypfsubmissions",
+    "narrow": 0.75,
+    "small": 0.65,
+    "effort": 0.8,
+    "why": [
+      "Playwriting only",
+      "One Los Angeles theater",
+      "You need a finished script"
+    ]
+  },
+  {
+    "id": "holocaust-art-writing",
+    "name": "Holocaust Art and Writing Contest",
+    "sponsor": "Chapman University",
+    "amount": 400,
+    "opened": "2026-12-01",
+    "deadline": "2027-02-01",
+    "deadlineNote": "Postmark date for mailed work. Digital entries are due February 3.",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "creative",
+    "about": "Watch a survivor's testimony, then respond with art, a poem, prose or a short film. Your school enters for you and can send only three entries, so ask a teacher soon. AI is not allowed, and Chapman keeps the rights to your work.",
+    "needs": [
+      "A teacher to register your school",
+      "Art, film, a poem of up to 30 lines, or prose of up to 500 words",
+      "Timestamp from the testimony"
+    ],
+    "url": "https://www.chapman.edu/research/institutes-and-centers/holocaust-education/holocaust-art-and-writing-contest/index.aspx",
+    "sourceURL": "https://www.chapman.edu/research/institutes-and-centers/holocaust-education/holocaust-art-and-writing-contest/index.aspx",
+    "narrow": 0.65,
+    "small": 0.65,
+    "effort": 0.65,
+    "why": [
+      "One survivor testimony theme",
+      "Three entries per school at most",
+      "Long testimony, then a careful piece"
+    ]
+  },
+  {
+    "id": "young-astronomer",
+    "name": "National Young Astronomer Award",
+    "sponsor": "Astronomical League",
+    "amountNote": "Telescope and convention trip. No cash listed",
+    "deadline": "2027-01-31",
+    "deadlineNote": "The sponsor's pages disagree. One says January 31 and another says March 31. Aim for January or email them.",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "project",
+    "about": "For students 14 to 19 who have done their own astronomy project. First place wins a telescope, and the top two get a trip to the national convention. US citizens can enter, and so can other students at US high schools.",
+    "needs": [
+      "Application form",
+      "Write-up of your astronomy project",
+      "Summary of your astronomy activities"
+    ],
+    "url": "https://www.astroleague.org/national-young-astronomer-award-2/",
+    "sourceURL": "https://www.astroleague.org/national-young-astronomer-award-2/",
+    "narrow": 0.8,
+    "small": 0.8,
+    "effort": 0.95,
+    "why": [
+      "Astronomy research only",
+      "Hobby club league",
+      "Needs a real research project"
+    ]
+  },
+  {
+    "id": "gannon-poetry",
+    "name": "Gannon High School Poetry Contest",
+    "sponsor": "Gannon University",
+    "amount": 70,
+    "deadline": "2027-02-01",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "creative",
+    "about": "Send one or two original poems. Open to grades 9 to 12 anywhere in the US. The top three also get a signed book and publication. The prize is small, but it's quick to enter.",
+    "needs": [
+      "One or two poems in a single file",
+      "Free Submittable account",
+      "An instructor's name and email"
+    ],
+    "url": "https://www.gannon.edu/academic-offerings/humanities-education-and-social-sciences/department-of-english/writing-contests/national-high-school-poetry-contest/",
+    "sourceURL": "https://www.gannon.edu/academic-offerings/humanities-education-and-social-sciences/department-of-english/writing-contests/national-high-school-poetry-contest/",
+    "narrow": 0.35,
+    "small": 0.8,
+    "effort": 0.25,
+    "why": [
+      "Any poem, any topic",
+      "Small university, small prize",
+      "One or two poems"
+    ]
+  },
+  {
+    "id": "mcc-peace-essay",
+    "name": "MCC Peace and Justice Essay",
+    "sponsor": "Mennonite Central Committee U.S.",
+    "amount": 1000,
+    "amountNote": "Honorable mentions get $250",
+    "deadline": "2027-02-26",
+    "deadlineNote": "Closes at 11:59pm Eastern.",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "essay",
+    "about": "Write about climate and peace, immigration, or conscientious objection, in English or Spanish. Only for Mennonite, Brethren in Christ and other Anabaptist youth, or students at Mennonite high schools in the US and Puerto Rico.",
+    "needs": [
+      "Essay on one of the three topics",
+      "Sent to your nearest MCC regional office"
+    ],
+    "url": "https://mcc.org/events/high-school-essay-contest",
+    "sourceURL": "https://mcc.org/events/high-school-essay-contest",
+    "narrow": 0.95,
+    "small": 0.9,
+    "effort": 0.65,
+    "why": [
+      "Anabaptist youth only",
+      "Small church agency contest",
+      "A policy essay"
+    ]
+  },
+  {
+    "id": "junior-duck-stamp",
+    "name": "Junior Duck Stamp Contest",
+    "sponsor": "U.S. Fish and Wildlife Service",
+    "amount": 1000,
+    "amountNote": "National first place. States give their own awards",
+    "deadlineNote": "Each state sets its own date. Check yours on the contest page.",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "creative",
+    "about": "Draw or paint a native North American duck, swan or goose by hand. You enter your state's contest first, and its top piece goes to nationals. For K to 12 students who are US citizens, nationals or resident aliens.",
+    "needs": [
+      "Hand-drawn or painted artwork",
+      "Entry form and reference form",
+      "Your state coordinator's address"
+    ],
+    "url": "https://www.fws.gov/program/junior-duck-stamp/junior-duck-stamp-contest-information",
+    "sourceURL": "https://www.fws.gov/program/junior-duck-stamp/junior-duck-stamp-contest-information",
+    "citizen": true,
+    "narrow": 0.6,
+    "small": 0.15,
+    "effort": 0.7,
+    "why": [
+      "Waterfowl art only",
+      "Over 13,100 entries last year",
+      "A careful hand-made piece"
+    ]
+  },
+  {
+    "id": "vfw-patriotic-art",
+    "name": "Patriotic Art Contest",
+    "sponsor": "VFW Auxiliary",
+    "amount": 15000,
+    "amountNote": "Top 2D award. The top 3D award is $2,500",
+    "deadline": "2027-03-31",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "creative",
+    "about": "Make a patriotic piece in 2D or 3D for students in grades 9 to 12. You enter through a local VFW Auxiliary, and not all of them take part, so find yours first. Citizens and lawful permanent residents can enter.",
+    "needs": [
+      "Original artwork",
+      "Entry form",
+      "A participating local VFW Auxiliary"
+    ],
+    "url": "https://vfwauxiliary.org/wp-content/uploads/2026/06/VFW-Patriotic-Art-Brochure_NEW-BROCHURE_2026-UPDATES_BLEED.pdf",
+    "sourceURL": "https://vfwauxiliary.org/wp-content/uploads/2026/06/VFW-Patriotic-Art-Brochure_NEW-BROCHURE_2026-UPDATES_BLEED.pdf",
+    "citizen": true,
+    "narrow": 0.4,
+    "small": 0.45,
+    "effort": 0.7,
+    "why": [
+      "Patriotic art only",
+      "National, but judged locally first",
+      "Artwork plus finding a sponsor"
+    ]
+  },
+  {
+    "id": "courageous-persuaders",
+    "name": "Courageous Persuaders",
+    "sponsor": "Detroit Auto Dealers Association",
+    "amountNote": "Over $21,000 in total in 2024. 2027 prizes not listed",
+    "deadline": "2027-04-05",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "video",
+    "about": "Make a commercial of 30 seconds or less that promotes safe driving to middle schoolers. For grades 9 to 12, age 19 or under, in the 48 connected states or DC. Work alone or in a team. The rules on music are strict.",
+    "needs": [
+      "Video of up to 30 seconds",
+      "Entry and consent forms",
+      "Music that follows the rules"
+    ],
+    "url": "https://courageouspersuaders.com/",
+    "sourceURL": "https://courageouspersuaders.com/official-rules/",
+    "narrow": 0.45,
+    "small": 0.55,
+    "effort": 0.6,
+    "why": [
+      "Safe driving ads only",
+      "Regional group with a national contest",
+      "A short, polished video"
+    ]
+  },
+  {
+    "id": "edison-pitch",
+    "name": "Thomas Edison Pitch Contest",
+    "sponsor": "Edison Innovation Foundation",
+    "amountNote": "Student and school prizes, not final yet",
+    "opened": "2026-12-01",
+    "deadline": "2027-01-13",
+    "deadlineNote": "Last day to register.",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "project",
+    "about": "Invent something, build a prototype and pitch it in a 4 to 8 minute video. For grades 4 to 12, alone or in a team of up to five. You need an adult mentor. Final videos are due April 26, 2027.",
+    "needs": [
+      "Registration and parent consent forms by January 13",
+      "An adult mentor",
+      "Prototype and pitch video"
+    ],
+    "url": "https://www.thomasedisonpitch.org/",
+    "sourceURL": "https://www.thomasedisonpitch.org/",
+    "narrow": 0.5,
+    "small": 0.65,
+    "effort": 0.95,
+    "why": [
+      "Inventions with a prototype",
+      "Small foundation, three finalists per age group",
+      "Months of building and testing"
+    ]
+  },
+  {
+    "id": "nh-bar-civics",
+    "name": "Civics Essay Contest (New Hampshire)",
+    "sponsor": "New Hampshire Bar Foundation",
+    "amount": 5000,
+    "amountNote": "Second and third place get $2,500",
+    "deadline": "2027-02-05",
+    "deadlineNote": "Closes at 5pm.",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "essay",
+    "about": "Only for 11th and 12th graders in New Hampshire. Play the judge and write a court order that decides whether someone can go home before trial.",
+    "needs": [
+      "Essay of 750 to 1,000 words",
+      "Entry form",
+      "Release form signed by a parent"
+    ],
+    "url": "https://www.nhbar.org/civics-essay-contest/",
+    "sourceURL": "https://www.nhbar.org/civics-essay-contest/",
+    "narrow": 0.95,
+    "small": 0.9,
+    "effort": 0.65,
+    "why": [
+      "New Hampshire juniors and seniors only",
+      "State bar charity",
+      "A legal-style essay"
+    ]
+  },
+  {
+    "id": "rodrigue-art-song",
+    "name": "Rodrigue Art and Song (Louisiana)",
+    "sponsor": "George Rodrigue Foundation of the Arts",
+    "amountNote": "Ten art finalists share $19,000. Three songwriters share $6,000",
+    "opened": "2026-10-29",
+    "deadline": "2027-01-22",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "creative",
+    "about": "Only for Louisiana juniors and seniors. Make a piece of art or a song about the 1927 flood. Five juniors are picked as art finalists. No GPA rule, and you don't have to study art or music. AI is not allowed.",
+    "needs": [
+      "Original artwork, or a song of 2 to 5 minutes",
+      "Online entry"
+    ],
+    "url": "https://georgerodriguefoundation.org/what-we-do/scholarship-art-contest/",
+    "sourceURL": "https://georgerodriguefoundation.org/what-we-do/scholarship-art-contest/",
+    "narrow": 0.9,
+    "small": 0.7,
+    "effort": 0.7,
+    "why": [
+      "Louisiana juniors and seniors only",
+      "State arts foundation",
+      "A finished artwork or song"
+    ]
+  },
+  {
+    "id": "mayflower-ny-essay",
+    "name": "Mayflower Essay Contest (New York)",
+    "sponsor": "Mayflower Society of New York",
+    "amount": 1620,
+    "amountNote": "Second place gets $500. Up to five more get $250 or more",
+    "deadline": "2027-05-07",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "essay",
+    "about": "Only for juniors and seniors in New York State. Write a one-page letter home as a teenager who has just spent a year in Plymouth in 1621. AI is not allowed.",
+    "needs": [
+      "One-page letter of about 500 words"
+    ],
+    "url": "https://www.mayflowernewyork.org/margaret-king-moore-essay-contest/",
+    "sourceURL": "https://www.mayflowernewyork.org/margaret-king-moore-essay-contest/",
+    "narrow": 0.85,
+    "small": 0.85,
+    "effort": 0.35,
+    "why": [
+      "New York juniors and seniors only",
+      "Small heritage society",
+      "Just one page"
+    ]
+  },
+  {
+    "id": "ninth-circuit-civics",
+    "name": "Civics Contest (Western States)",
+    "sponsor": "U.S. Courts for the Ninth Circuit",
+    "amount": 3000,
+    "amountNote": "Then $1,700 and $1,000. Local courts may add prizes",
+    "opens": "2027-01-06",
+    "deadline": "2027-03-05",
+    "deadlineNote": "Closes at 11:59pm Pacific.",
+    "added": "2026-12-21",
+    "checked": "2026-12-21",
+    "kind": "essay",
+    "about": "Only for grades 9 to 12 in Alaska, Arizona, California, Hawaii, Idaho, Montana, Nevada, Oregon, Washington, Guam and the Northern Marianas. Enter an essay, a video or both on compromise in American history.",
+    "needs": [
+      "Essay or video on one historical disagreement",
+      "Online entry for your court district"
+    ],
+    "url": "https://www.ce9.uscourts.gov/civics-contest",
+    "sourceURL": "https://www.ce9.uscourts.gov/civics-contest",
+    "narrow": 0.5,
+    "small": 0.55,
+    "effort": 0.7,
+    "why": [
+      "Western states only",
+      "Local round first, with its own prizes",
+      "Researched essay or video"
+    ]
   }
 ]
